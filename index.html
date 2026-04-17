@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/webp" href="resize-icon.webp">
+    <title>Image Resize and Compress</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main container(this container store all the other containers) -->
+    <div class="mainContainer">
+        <!-- this imgSelectBox container image, and file select input -->
+        <div class="imgSelectBox" >
+            <img src="upload icon.svg" alt="upload">
+            <p>Select Image to Uplode</p>
+            <input type="file" class="fileInput" accept="image/*" hidden>
+        </div>
+        <!-- this container will store all the other content like size and qulity and download button etc. -->
+        <div class="optionsContainer">
+            <div class="row sizes">
+                <div class="column width">
+                    <label for="widthInput">Width</label>
+                    <input type="number" name="width" id="widthInput">
+                </div>
+                <div class="column Height">
+                    <label for="HeightInput">Height</label>
+                    <input type="number" name="Height" id="HeightInput">
+                </div>
+            </div>
+            <div class="row checkboxes">
+                <div class="column ratio">
+                    <input type="checkbox" name="ratio" id="ratioInput" checked>
+                    <label for="ratioInput">Lock aspect ratio</label>
+                </div>
+                <div class="column quality">
+                    <input type="checkbox" name="quality" id="qualityInput">
+                    <label for="qualityInput">Reduce quality</label>
+                </div>
+            </div>
+
+            <div class="download">
+                <button class="downloadBtn">download Image</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

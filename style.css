@@ -1,0 +1,136 @@
+/* import Google font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+
+/* reset all the margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: "Poppins", sans-serif;
+    min-height: 100vh;
+    min-width: 100vw;
+    display: grid;
+    place-items: center;
+    background-color: rgb(161, 161, 247);
+}
+
+/* ******** Main Container ******** */
+.mainContainer {
+    background-color: white;
+    width: 400px;
+    height: auto;
+    padding: 1.5rem;
+    border-radius: 7px;
+}
+
+/* ******* imgSelectBox Container *********  */
+.imgSelectBox {
+    height: 200px;
+    border: 2px dashed rgb(105, 103, 103);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.imgSelectBox.active {
+    border: none;
+}
+
+.imgSelectBox.active img {
+    height: 100%;
+    width: 100%;
+    border-radius: 5px;
+}
+
+.imgSelectBox.active p {
+    display: none;
+}
+
+.imgSelectBox p {
+    font-weight: 600;
+}
+
+/* *******  optionsContainer Container ********** */
+.optionsContainer {
+    padding-top: 22px;
+
+}
+
+.optionsContainer .row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.optionsContainer .row .column {
+    width: calc(100% / 2 - 13px);
+}
+
+.optionsContainer .row .column label {
+    font-size: 1rem;
+}
+
+.optionsContainer .sizes .column label {
+    margin-left: 4px;
+    font-weight: 500;
+    color: #494545;
+}
+
+/* this will select all the "input" tag with the "type = number"  in .size container */
+.optionsContainer .sizes .column input[type="number"] {
+    width: 100%;
+    outline: none;
+    height: 40px;
+    padding: 7px 5px;
+    font-size: 16px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+}
+
+/* this style will work when we select the "input type = number" tag by mouse */
+.optionsContainer .sizes .column input[type="number"]:focus {
+    border: 2px solid #927dfc;
+    padding: 0 14px;
+}
+
+.optionsContainer .checkboxes {
+    margin-top: 16px;
+}
+
+/* this will select all the "input" tag with the "type = checkbox"  in .checkboxes container */
+.optionsContainer .checkboxes .column input[type="checkbox"] {
+    width: 14px;
+    height: 14px;
+    margin-right: 3px;
+    accent-color: #927dfc;
+    cursor: pointer;
+}
+
+/* styling download container */
+.optionsContainer .download {
+    margin-top: 20px;
+    width: 100%;
+    margin-bottom: 6px;
+}
+
+/* styling download button */
+.optionsContainer .download .downloadBtn {
+    width: 100%;
+    border: none;
+    outline: none;
+    height: 40px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: white;
+    background-color: rgb(128 128 225);
+    text-transform: uppercase;
+    padding: 10px 20px;
+    border-radius: 3px;
+    cursor: pointer;
+}
